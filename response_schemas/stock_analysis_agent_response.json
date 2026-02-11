@@ -1,0 +1,101 @@
+{
+  "agent_name": "Stock Analysis Agent",
+  "agent_id": "698bcc0271cc26621aa010ed",
+  "agent_purpose": "stock_analysis",
+  "description": "Researches configured portfolio stocks, analyzes market conditions, price movements, news sentiment, and compiles comprehensive morning briefing. Sends analysis via email.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "market_overview": "string",
+        "stock_analyses": [
+          {
+            "ticker": "string",
+            "current_price": "string",
+            "price_change": "string",
+            "sentiment": "string",
+            "key_news": "string",
+            "analysis": "string"
+          }
+        ],
+        "email_sent": "boolean",
+        "recipient": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Comprehensive analysis of AAPL and TSLA stocks, including recent price movements and market sentiments.",
+      "data": {
+        "market_overview": "The overall market is showing a bullish trend with increasing optimism among investors, supported by recent economic data and strong earnings reports from major companies.",
+        "stock_analyses": [
+          {
+            "ticker": "AAPL",
+            "current_price": "$174.25",
+            "price_change": "+1.5% (Daily), +3.2% (Weekly), +5.4% (Monthly)",
+            "sentiment": "Positive",
+            "key_news": "Apple has announced strong sales performance and improved supply chain logistics, boosting investor confidence.",
+            "analysis": "Technically, AAPL is trading above its 50-day moving average, indicating a strong upward trend. Fundamentals remain solid with continued revenue growth driven by new product launches."
+          },
+          {
+            "ticker": "TSLA",
+            "current_price": "$255.67",
+            "price_change": "+2.0% (Daily), +1.8% (Weekly), +6.1% (Monthly)",
+            "sentiment": "Neutral to Positive",
+            "key_news": "Tesla's quarterly earnings surpassed analyst expectations, but concerns remain regarding competition in the EV market.",
+            "analysis": "TSLA is approaching resistance levels near $260 but has strong buying momentum. Fundamental performance hinges on delivery growth and expansion strategies."
+          }
+        ],
+        "email_sent": true,
+        "recipient": "investor@example.com"
+      }
+    },
+    "metadata": {
+      "agent_name": "Stock Analysis Agent",
+      "timestamp": "2023-10-10T09:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T00:26:11.927117",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Comprehensive analysis of AAPL and TSLA stocks, including recent price movements and market sentiments.",
+      "data": {
+        "market_overview": "The overall market is showing a bullish trend with increasing optimism among investors, supported by recent economic data and strong earnings reports from major companies.",
+        "stock_analyses": [
+          {
+            "ticker": "AAPL",
+            "current_price": "$174.25",
+            "price_change": "+1.5% (Daily), +3.2% (Weekly), +5.4% (Monthly)",
+            "sentiment": "Positive",
+            "key_news": "Apple has announced strong sales performance and improved supply chain logistics, boosting investor confidence.",
+            "analysis": "Technically, AAPL is trading above its 50-day moving average, indicating a strong upward trend. Fundamentals remain solid with continued revenue growth driven by new product launches."
+          },
+          {
+            "ticker": "TSLA",
+            "current_price": "$255.67",
+            "price_change": "+2.0% (Daily), +1.8% (Weekly), +6.1% (Monthly)",
+            "sentiment": "Neutral to Positive",
+            "key_news": "Tesla's quarterly earnings surpassed analyst expectations, but concerns remain regarding competition in the EV market.",
+            "analysis": "TSLA is approaching resistance levels near $260 but has strong buying momentum. Fundamental performance hinges on delivery growth and expansion strategies."
+          }
+        ],
+        "email_sent": true,
+        "recipient": "investor@example.com"
+      }
+    },
+    "metadata": {
+      "agent_name": "Stock Analysis Agent",
+      "timestamp": "2023-10-10T09:00:00Z"
+    }
+  },
+  "test_passed": true
+}
